@@ -1,0 +1,3 @@
+dataset,seed,training_rows,validation_rows,data_loading_seconds,feature_PCA_training_seconds,validation_transform_seconds,raw_feature_dimension,pca_components,retained_training_variance
+hmeq,10,4768,596,0.010260195005685091,0.011633079033344984,0.002814752049744129,18,7,0.6191194474090058
+taiwan,10,24000,3000,0.6001802070531994,0.049021956976503134,0.004509018966928124,55,7,0.6050920791940951

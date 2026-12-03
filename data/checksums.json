@@ -1,0 +1,6 @@
+{
+  "german_numeric": {"filename": "german-data-numeric", "sha256": "2752b044394958ab6dd193a0b56ca0f0b3a2d8bc7cb8c008e35a5e84bbec02f8"},
+  "south_german": {"filename": "SouthGermanCredit.asc", "sha256": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f"},
+  "hmeq": {"filename": "hmeq.csv", "sha256": "aecb99e8e6b3ccf5f3c0f8ee189bbcd6b7b457fccc5f8a61d8c9f1a0b27074cd"},
+  "taiwan": {"filename": "default of credit card clients.xls", "sha256": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933"}
+}

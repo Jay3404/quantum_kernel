@@ -1,0 +1,141 @@
+{
+  "files": {
+    "selected_seed_metrics.csv": {
+      "source": "code/results/cmc_revision_full_exact_20261202/selected_seed_metrics.csv",
+      "sha256": "1c9a1ec13f77365f4c357a944666788bb9fd88d178d7fb6bd8b4b4fc72d75d8d",
+      "bytes": 869228
+    },
+    "paired_statistics.csv": {
+      "source": "code/results/cmc_revision_exact_statistics_20261202/paired_statistics.csv",
+      "sha256": "a96814320c3d411e34c0d38169944aeab0602cdd44404ed5484dcc092237d2ce",
+      "bytes": 89094
+    },
+    "paired_seed_differences.csv": {
+      "source": "code/results/cmc_revision_exact_statistics_20261202/paired_seed_differences.csv",
+      "sha256": "3f11a95ecf65ff2f69d477ce6741fa0219410e56a7abb05dbac7e4837f11257b",
+      "bytes": 275194
+    },
+    "metric_summary.csv": {
+      "source": "code/results/cmc_revision_exact_statistics_20261202/metric_summary.csv",
+      "sha256": "e4080d677d8bbaf7a5d719e20ed7e48db498fec94e2890f93c7ec6d52bba55d7",
+      "bytes": 106333
+    },
+    "all_cost_sensitivity_Holm936.csv": {
+      "source": "code/results/cmc_revision_exact_statistics_20261202/all_cost_sensitivity_Holm936.csv",
+      "sha256": "63c4ad050eb7b590ae3c215c9e4b108cf1cf937efb03f5b2650ea2bce55e90b8",
+      "bytes": 453482
+    },
+    "matched_geometry_primary.csv": {
+      "source": "code/results/cmc_revision_exact_geometry_20261202/matched_geometry_primary.csv",
+      "sha256": "a478b881d750b7e09e61feebf734549a0ee1d161682579ed45d6817f47512d71",
+      "bytes": 52927
+    },
+    "geometry_sensitivity_cases.csv": {
+      "source": "code/results/cmc_revision_exact_geometry_20261202/geometry_sensitivity_cases.csv",
+      "sha256": "afae4c1acb681f5b04840f384f2f1a7ef807969a4a1d3f6f7f36e267a9069470",
+      "bytes": 1385363
+    },
+    "geometry_sensitivity_summary.csv": {
+      "source": "code/results/cmc_revision_exact_geometry_20261202/geometry_sensitivity_summary.csv",
+      "sha256": "88a7b4e18233eb0ecd167b6b22d53e04635af0fe03f426a431d8c18f9a202c7e",
+      "bytes": 24502
+    },
+    "geometry_sensitivity_seed_means.csv": {
+      "source": "code/results/cmc_revision_exact_geometry_20261202/geometry_sensitivity_seed_means.csv",
+      "sha256": "576a2fbdd515ec7ad8d9f8be8a3a5d578d79710632443d460698d3709e47d86c",
+      "bytes": 127078
+    },
+    "descriptive_geometry_cost_correlations.csv": {
+      "source": "code/results/cmc_revision_exact_geometry_20261202/descriptive_geometry_cost_correlations.csv",
+      "sha256": "d4c3bdb902cfdc879a9f42697b37555fea89e6a5967ea2d257ff02f4850b5a8c",
+      "bytes": 7099
+    },
+    "angle_scaling_seed_metrics.csv": {
+      "source": "code/results/cmc_revision_angle_scaling_20261202/selected_seed_metrics.csv",
+      "sha256": "7fa57d6f1f0a02de0435ebc05c5af3a9c6a86530946f3a6bda59fc1dedba867d",
+      "bytes": 55991
+    },
+    "native_rbf_seed_metrics.csv": {
+      "source": "code/results/cmc_revision_native_rbf_20261202/selected_seed_metrics.csv",
+      "sha256": "8ba14f8c38be817772f228a066ffb113092926e915007eb085cfd184a2469da5",
+      "bytes": 21225
+    },
+    "restricted_bandwidth_seed_metrics.csv": {
+      "source": "code/results/cmc_revision_append_bandwidth_20261202/selected_seed_metrics.csv",
+      "sha256": "18b131eb3ccd1a6e1297d4454d396583d444b871bcba803f98f4df4a1f6b2e47",
+      "bytes": 44811
+    },
+    "selection_agreement_summary.csv": {
+      "source": "code/results/cmc_revision_selection_audit_20261202/selection_agreement_summary.csv",
+      "sha256": "4614a7ebf129248d73245c1479c83cf9d9011b2ef6f498053fc8353ddecbcddf",
+      "bytes": 3437
+    },
+    "selection_agreement_seed.csv": {
+      "source": "code/results/cmc_revision_selection_audit_20261202/selection_agreement_seed.csv",
+      "sha256": "d2c8e29009cdbe2919a80c61e2575185cb339736104dc0f73fca4967a97c2c41",
+      "bytes": 64940
+    },
+    "candidate_validation_metrics.csv": {
+      "source": "code/results/cmc_revision_selection_audit_20261202/candidate_validation_metrics.csv",
+      "sha256": "0902b572ccf5d01244fffa273aefa25868db1249a2fd495b3f140dbb464e5f2d",
+      "bytes": 3453603
+    },
+    "risk_score_partition_metrics.csv": {
+      "source": "code/results/cmc_revision_archive_20261202/risk_score_partition_metrics.csv",
+      "sha256": "7eedd842af906ccfdcd6e1b941aec0c7bc61d0c657217c021ce030415bc4de7b",
+      "bytes": 80980
+    },
+    "risk_score_distribution_distances.csv": {
+      "source": "code/results/cmc_revision_archive_20261202/risk_score_distribution_distances.csv",
+      "sha256": "a4220b24fcee0fe0c1933b1a0a856246117c6d975f9ec3687ff671be5f7b231a",
+      "bytes": 16123
+    },
+    "trivial_rule_seed_metrics.csv": {
+      "source": "code/results/cmc_revision_archive_20261202/trivial_rule_seed_metrics.csv",
+      "sha256": "15043cbfdfbfb27595d0e89f5552d580a1ae042fe6ff1fa58b5a578ac4b0920d",
+      "bytes": 6008
+    },
+    "trivial_rule_summary.csv": {
+      "source": "code/results/cmc_revision_archive_20261202/trivial_rule_summary.csv",
+      "sha256": "ac4884dcf41569b94fbed3c2d83d6aec84de187dfc8b3ad983eedc09c143b0f1",
+      "bytes": 1048
+    },
+    "pca_training_variance_seed.csv": {
+      "source": "code/results/cmc_revision_archive_20261202/pca_training_variance_seed.csv",
+      "sha256": "0c656b0257702e61a152cc69cf3de7c0db0aa09a2685c976db963e925495c319",
+      "bytes": 9863
+    },
+    "pca_training_variance_summary.csv": {
+      "source": "code/results/cmc_revision_archive_20261202/pca_training_variance_summary.csv",
+      "sha256": "b465932bfd736e1fdcc05c4592f9b10b8f5e00649c2ac6e26e6904ee395d38ef",
+      "bytes": 532
+    },
+    "selected_model_computational_profile.csv": {
+      "source": "manuscript/revision_20261202/final_results/selected_model_computational_profile.csv",
+      "sha256": "e3cd8332043037e693cd32f2deba387689e11ebf5733bdbfc8a1770a428de87c",
+      "bytes": 2711
+    },
+    "teacher_computational_profile.csv": {
+      "source": "manuscript/revision_20261202/final_results/teacher_computational_profile.csv",
+      "sha256": "6c07123a5cd6d0f641c603d1d6e8af1aa883b01b5d907182847e708c180b8866",
+      "bytes": 576
+    },
+    "preprocessing_computational_profile.csv": {
+      "source": "manuscript/revision_20261202/final_results/preprocessing_computational_profile.csv",
+      "sha256": "051bf43ef8a5e53505537a61f47c59f1f88f4cde6e67000bdb9c4c2d3ebcecc3",
+      "bytes": 396
+    },
+    "actual_XGB_and_baseline_search_summary.csv": {
+      "source": "manuscript/revision_20261202/search_runtime/actual_XGB_and_baseline_search_summary.csv",
+      "sha256": "5eb4a7c5119864ac0e6c86a66287c489c4f1a2f35c0ee63a256b135f77e433c6",
+      "bytes": 14017
+    },
+    "all_search_job_measurements.csv": {
+      "source": "manuscript/revision_20261202/search_runtime/all_search_job_measurements.csv",
+      "sha256": "b2641b7bb1ef23eb5e04cbb6699509029fc49875b379b67fcce902b567c07501",
+      "bytes": 232777
+    }
+  },
+  "source_values_unchanged": true,
+  "relationship": "These exact-selection revision results are separate from the original submitted approximate-selection results"
+}
